@@ -40,15 +40,15 @@ Al finalizar este módulo deberías ser capaz de:
 
 5. [x] **Expresiones JavaScript:** Renderiza una expresión JavaScript simple (`{2 + 2}`) dentro de JSX.
 
-6. **Operador ternario:** Utiliza un operador ternario para mostrar "Mayor de edad" o "Menor de edad", según una variable numérica.
+6. [x] **Operador ternario:** Utiliza un operador ternario para mostrar "Mayor de edad" o "Menor de edad", según una variable numérica.
 
 7. [x] **Clases CSS:** Añade una clase CSS a un elemento JSX utilizando el atributo `className`.
 
-8. **Listas estáticas:** Crea un componente `Lista` que renderice un `<ul>` con tres elementos `<li>`.
+8. [x] **Listas estáticas:** Crea un componente `Lista` que renderice un `<ul>` con tres elementos `<li>`.
 
 9. [x] **Comentarios JSX:** Utiliza un comentario (`{/* ... */}`) dentro de un bloque JSX.
 
-10. **Primeras props:** Crea un componente que reciba un nombre mediante `props` y lo muestre dentro de un `<span>`.
+10. [x] **Primeras props:** Crea un componente que reciba un nombre mediante `props` y lo muestre dentro de un `<span>`.
 
 11. [x] **Estilos en línea:** Renderiza un elemento JSX utilizando el atributo `style` para definir propiedades CSS.
 
@@ -56,9 +56,9 @@ Al finalizar este módulo deberías ser capaz de:
 
 13. [x] **Propiedad children:** Anida un componente dentro de otro y muestra su contenido mediante `props.children`.
 
-14. **Renderizado nulo:** Crea un componente que retorne `null`. Comprueba que no se renderice ningún elemento en pantalla.
+14. [x] **Renderizado nulo:** Crea un componente que retorne `null`. Comprueba que no se renderice ningún elemento en pantalla.
 
-15. **Desafío — Layout:** Crea un componente `Layout` que envuelva a otros dos componentes hijos.
+15. [x] **Desafío — Layout:** Crea un componente `Layout` que envuelva a otros dos componentes hijos.
 
 ---
 
@@ -66,13 +66,13 @@ Al finalizar este módulo deberías ser capaz de:
 
 **Objetivo:** Comprender cómo integrar variables, expresiones y operaciones JavaScript dentro de JSX.
 
-16. **Interpolación de variables:** Crea una variable `producto` con el valor `"Notebook"` y muestra su contenido dentro de un `<h2>`.
+16. [x] **Interpolación de variables:** Crea una variable `producto` con el valor `"Notebook"` y muestra su contenido dentro de un `<h2>`.
 
-17. **Múltiples expresiones:** Crea un componente `Perfil` que muestre tu nombre, edad y profesión utilizando variables JavaScript.
+17. [x] **Múltiples expresiones:** Crea un componente `Perfil` que muestre tu nombre, edad y profesión utilizando variables JavaScript.
 
 18. [x] **Concatenación de cadenas:** Crea un componente `NombreCompleto` que combine las variables `nombre` y `apellido` para mostrar el nombre completo.
 
-19. **Operaciones matemáticas:** Crea un componente `Calculadora` que reciba dos números y muestre:
+19. [x] **Operaciones matemáticas:** Crea un componente `Calculadora` que reciba dos números y muestre:
     - Suma.
     - Resta.
     - Multiplicación.
@@ -105,7 +105,7 @@ Al finalizar este módulo deberías ser capaz de:
     >
     > **Para pensar:** ¿por qué las operaciones van en variables **antes** del `return` y no escritas directamente dentro del JSX? Las dos formas funcionan. ¿Cuál se lee mejor?
 
-20. **Atributos dinámicos:** Crea un componente `ImagenProducto` que utilice variables para definir dinámicamente los atributos `src`, `alt` y `title` de una imagen.
+20. [x] **Atributos dinámicos:** Crea un componente `ImagenProducto` que utilice variables para definir dinámicamente los atributos `src`, `alt` y `title` de una imagen.
 
 ---
 
@@ -113,7 +113,7 @@ Al finalizar este módulo deberías ser capaz de:
 
 **Objetivo:** Aprender a construir interfaces mediante componentes independientes, reutilizables y composables.
 
-21. **Componente reutilizable:** Crea un componente `Etiqueta` que reciba un texto mediante props y lo muestre dentro de un `<span>`.
+21. [x] **Componente reutilizable:** Crea un componente `Etiqueta` que reciba un texto mediante props y lo muestre dentro de un `<span>`.
 
 22. **Composición con children:** Crea un componente `Caja` que reciba contenido mediante `props.children` y lo muestre dentro de un contenedor con borde.
 

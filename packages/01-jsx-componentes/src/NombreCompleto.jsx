@@ -1,10 +1,10 @@
 export function NombreCompleto() {
-    const PrimerNombre = "Camila";
-    const ApellidoPaterno = "Zaragoza";
+    const nombre = "Camila";
+    const apellido = "Zaragoza";
 
     return (
-        <>
-            {PrimerNombre + " " + ApellidoPaterno}
-        </>
+        <p className="mt-4 text-lg font-semibold text-indigo-600">
+            {`${nombre} ${apellido}`}
+        </p>
     );
 }

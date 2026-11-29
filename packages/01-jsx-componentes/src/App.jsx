@@ -4,7 +4,7 @@ import { Contenedor } from "./Contenedor"
 import { Fragmentos } from "./Fragmentos";
 import { Expresiones } from "./Expresiones";
 import { Operador } from "./Operador"
-import { Listas } from "./Listas"
+import { Lista } from "./Lista"
 import { Nombre } from "./Nombre"
 import { Icono } from "./Icono"
 import { Card } from "./Card"
@@ -16,9 +16,14 @@ import { Perfil } from "./Perfil"
 import {NombreCompleto} from "./NombreCompleto"
 import { Calculadora } from "./Calculadora";
 import { ImagenProducto } from "./ImagenProducto";
+import { Layout } from "./Layout";
+import { Encabezado } from "./Encabezado";
+import { Contenido } from "./Contenido";
+import { CalculadoraBasica } from "./CalculadoraBasica";
+import { Etiqueta } from "./Etiqueta";
 function App() {
-  let producto = "Notebook";
-  let detailsProducto = {
+  const producto = "Notebook";
+  const detailsProducto = {
         imagen: {
           src: "https://audiomusicacl.vtexassets.com/arquivos/ids/215606/V2-213801-ROCKSTARTER_WH_PACK_GUITARRA_ELECTRICA_FREEMAN.jpg?v=639265624433270000",
           alt: "Pack de guitarra eléctrica Freeman Rockstarter - White",
@@ -26,9 +31,9 @@ function App() {
         categorias: ["Instrumentos de cuerda", "Guitarras"],
         title: "Pack de guitarra eléctrica Freeman Rockstarter - White",
         description: "El Pack Rockstarter de Freeman es la opción perfecta para quienes desean iniciarse en el mundo de la guitarra eléctrica con un set completo, confiable y accesible. Incluye una guitarra estilo Strato en pulcro color blanco con pickguard negro en estilo vintage, con cuerpo de tilo, un mástil delgado de arce y un diapasón en palo de rosa, combinación que asegura comodidad, ligereza y una digitación amigable para el principiante, ayudando al desarrollo progresivo de la técnica.",
-        cantidadReseña: 24,
-        precioNormal: 199.990,
-        precioOferta: 149.990
+        cantidadResenas: 24,
+        precioNormal: 199990,
+        precioOferta: 149990
 
     }
   return (
@@ -36,6 +41,10 @@ function App() {
       <Header>
         <Nav />
       </Header>
+      <Layout>
+        <Encabezado/>
+        <Contenido/>
+      </Layout>
       <main className="max-w-7xl mx-auto px-6">
 
         {/* Hero */}
@@ -88,7 +97,7 @@ function App() {
             <p className="text-slate-500 mt-2">
               Una pequeña lista de amigos.
             </p>
-            <Listas />
+            <Lista />
           </div>
 
         </section>
@@ -111,7 +120,7 @@ function App() {
 
         <Nulo />
         <section className="grid md:grid-cols-2 gap-8 mt-8">
-          <h2 className="bg-white rounded-3xl p-6 lg:p-8 shadow-lg border border-slate-100">
+          <h2 className="bg-white rounded-3xl p-6 lg:p-8 shadow-lg border border-slate-100 text-3xl font-bold text-slate-900 flex items-center justify-center">
             {producto}
           </h2>
           <div className="bg-white rounded-3xl p-6 lg:p-8 shadow-lg border border-slate-100">
@@ -124,7 +133,17 @@ function App() {
           <Calculadora/>
           <ImagenProducto producto={detailsProducto}/>
         </section>
-
+        <section className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-8">
+            <CalculadoraBasica a={10} b={5} operacion="sumar" />
+            <CalculadoraBasica a={5} b={3} operacion="restar" />
+            <CalculadoraBasica a={15} b={4} operacion="multiplicar" />
+            <CalculadoraBasica a={16} b={3} operacion="dividir" />
+            <CalculadoraBasica a={9} b={0} operacion="dividir" />
+        </section>
+        <section className="grid md:grid-cols-2 gap-8 mt-8">
+          <Etiqueta titulo="Etiqueta 1" descripcion="Esta es la descripción de la etiqueta 1." />
+          <Etiqueta titulo="Etiqueta 2" descripcion="Esta es la descripción de la etiqueta 2." />
+        </section>
 
 
         <footer className="mt-12 py-8 border-t border-slate-200 flex flex-wrap gap-4 justify-between items-center">

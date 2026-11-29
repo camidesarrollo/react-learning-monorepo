@@ -1,4 +1,4 @@
-export function Listas() {
+export function Lista() {
     return (
         <ul className="mt-4 space-y-3 text-lg">
             <li className="border-b border-slate-200 pb-3">🐶 Perro</li>

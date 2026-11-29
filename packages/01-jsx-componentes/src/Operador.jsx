@@ -5,10 +5,10 @@ export function Operador() {
     const [edad, setEdad] = useState("");
     const [mensaje, setMensaje] = useState("");
 
-    function CalcularEdad(){
-        return edad >= 18 ? setMensaje("Es mayor de edad") :             setMensaje("Es menor de edad"); 
+    function calcularEdad(){
+        if (edad === "") return;
+        setMensaje(edad >= 18 ? "Es mayor de edad" : "Es menor de edad")
     }
-
     return (
         <form className="bg-white rounded-3xl p-6 lg:p-8 shadow-lg border border-slate-100">
             <h3 className="text-2xl font-bold text-slate-900">
@@ -41,12 +41,12 @@ export function Operador() {
             <input
                 type="button"
                 value="Calcular"
-                onClick={CalcularEdad}
+                onClick={calcularEdad}
                 className="w-full mt-5 py-3 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 text-white font-semibold hover:opacity-90 cursor-pointer"
             />
 
             {
-                mensaje != "" && (
+                mensaje !== "" && (
                     <span className="block mt-4 text-center font-medium text-slate-700">
                         {mensaje}
                     </span>
