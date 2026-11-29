@@ -1,0 +1,7 @@
+div.tarjeta{
+    max-width: 36rem;
+    margin-top: 1.5rem;
+    padding: 1.25rem 1.5rem;
+    border: 2px solid #c7d2fe;
+    border-radius: 1.5rem;
+}

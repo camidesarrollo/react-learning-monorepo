@@ -1,0 +1,4 @@
+packages:
+  # Le decimos a pnpm que todos los paquetes están en la carpeta 'packages'
+  - 'packages/*'
+  - "apps/*"

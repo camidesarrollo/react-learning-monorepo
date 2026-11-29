@@ -1,0 +1,201 @@
+
+/* Solo estilos de la tarjeta: nada de "*" ni "body", porque afectarían a toda la página.
+   Tailwind ya reinicia márgenes y paddings, y la fuente Inter se carga en index.html */
+
+.product-card {
+  width: 100%;
+  max-width: 350px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.10);
+}
+
+/* Imagen */
+
+.product-image {
+  height: 260px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4f4f4;
+  padding: 25px;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.06);
+}
+
+/* Badge */
+
+.product-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 1;
+  background: #e85d4a;
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 7px 11px;
+  border-radius: 6px;
+  letter-spacing: 0.4px;
+}
+
+/* Favoritos */
+
+.favorite-button {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 2;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: white;
+  color: #777;
+  font-size: 19px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.favorite-button:hover {
+  color: #e85d4a;
+  transform: scale(1.1);
+}
+
+/* Información */
+
+.product-details {
+  padding: 22px;
+}
+
+.product-category {
+  display: block;
+  color: #9298a3;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.product-title {
+  color: #252a34;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.product-description {
+  color: #858b96;
+  font-size: 13px;
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+
+/* Rating */
+
+.product-rating {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 18px;
+}
+
+.product-rating span {
+  color: #f5ae42;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.product-rating small {
+  color: #9ca3af;
+  font-size: 11px;
+}
+
+/* Footer */
+
+.product-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.product-pricing {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.old-price {
+  color: #a0a5ad;
+  font-size: 12px;
+  text-decoration: line-through;
+}
+
+.current-price {
+  color: #252a34;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.cart-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 11px 15px;
+  background: #252a34;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.cart-button:hover {
+  background: #414958;
+}
+
+.cart-button:focus-visible,
+.favorite-button:focus-visible {
+  outline: 3px solid #8bb9ff;
+  outline-offset: 3px;
+}
+
+/* Responsive */
+
+@media (max-width: 400px) {
+  .product-details {
+    padding: 18px;
+  }
+
+  .product-image {
+    height: 230px;
+  }
+
+  .cart-button {
+    padding: 10px 12px;
+  }
+}
